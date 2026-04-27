@@ -1,0 +1,55 @@
+body {
+  background-color: rgb(238, 235, 235);
+}
+#Titulo1{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f0f0;
+  color: #d61b1b;
+}
+
+
+#Titulo2{
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #6b61619f;
+}
+
+#titulo2{
+    color: rgb(0, 0, 0);
+
+}
+
+.fundoAzul{
+
+    color: rgb(0, 0, 0);
+}
+  
+input {
+      padding: 15px 20px;
+      border-radius: 10px;
+      margin-top: 10px;
+
+
+}
+
+label{
+
+    display: block;
+    margin-bottom: 8px;
+
+
+}
+
+.botoes:hover {
+  background-color: rgb(156, 144, 144);
+}
+
+.botoes {
+  padding: 10px;
+  border-radius: 5px;
+}
+
+
+
